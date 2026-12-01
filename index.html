@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="李乐煜的个人主页，记录光子晶体建模、计算物理和实验数据分析项目。">
+  <title>李乐煜 · 个人主页</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f5f7fa;
+      --paper: #fff;
+      --ink: #172b40;
+      --muted: #4a5e71;
+      --accent: #18577a;
+      --line: #dce4ec;
+      --space: clamp(1.3rem, 4vw, 3.5rem);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+      font-size: 1rem;
+      line-height: 1.75;
+    }
+
+    a { color: var(--accent); text-underline-offset: 0.22em; }
+    a:hover { color: #113c55; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    .frame { width: min(70rem, calc(100% - 2 * var(--space))); margin-inline: auto; }
+
+    .site-header {
+      border-top: 4px solid var(--accent);
+      border-bottom: 1px solid var(--line);
+      background: var(--paper);
+    }
+
+    .navigation {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.2rem clamp(0.85rem, 3vw, 1.7rem);
+      min-height: 3.8rem;
+      font-size: 0.94rem;
+    }
+
+    .navigation a { display: inline-block; padding-block: 0.45rem; }
+    .site-name { font-weight: 750; color: var(--ink); text-decoration: none; }
+    .skip-link { position: absolute; inset: -20rem auto auto 0.75rem; }
+    .skip-link:focus {
+      z-index: 2;
+      inset-block-start: 0.75rem;
+      padding: 0.5rem 0.85rem;
+      background: var(--paper);
+    }
+
+    /* 桌面用两列，窄屏把侧栏移到正文上方。 */
+    .page {
+      display: grid;
+      grid-template-columns: minmax(11rem, 16rem) minmax(0, 1fr);
+      align-items: start;
+      margin-block: clamp(1.5rem, 4vw, 3.2rem);
+      border: 1px solid var(--line);
+      background: var(--paper);
+    }
+
+    .sidebar { padding: var(--space) clamp(1.2rem, 3vw, 2.15rem); }
+    .avatar {
+      display: grid;
+      place-items: center;
+      width: 4.5rem;
+      height: 4.5rem;
+      border-radius: 50%;
+      background: #e8f1f7;
+      color: var(--accent);
+      font-size: 1.35rem;
+      font-weight: 750;
+      letter-spacing: 0.04em;
+    }
+
+    h1, h2, h3 { line-height: 1.4; }
+    h1 { margin: 1rem 0 0.15rem; font-size: clamp(1.75rem, 4vw, 2.2rem); }
+    .romanized { margin: 0; color: var(--muted); font-size: 0.98rem; }
+    .focus { margin: 1.25rem 0 0.75rem; font-weight: 650; }
+    .account { font-size: 0.94rem; overflow-wrap: anywhere; }
+
+    main { padding: var(--space); border-left: 1px solid var(--line); }
+    section + section { margin-top: 2.5rem; }
+    h2 { margin: 0 0 0.9rem; padding-bottom: 0.55rem; border-bottom: 1px solid var(--line); font-size: 1.36rem; }
+    h3 { margin: 0; font-size: 1.08rem; }
+    p { margin: 0; }
+    .bio, .entry p { color: var(--muted); }
+    .entry + .entry { margin-top: 1.35rem; padding-top: 1.35rem; border-top: 1px solid var(--line); }
+    .entry-header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.2rem 1rem; align-items: baseline; }
+    .category { color: var(--accent); font-size: 0.88rem; }
+    .entry p { margin-top: 0.38rem; }
+    .entry .status { font-size: 0.9rem; }
+    .tools { display: grid; gap: 0.58rem; margin: 0; }
+    .tools div { display: grid; grid-template-columns: 5.8rem minmax(0, 1fr); column-gap: 0.55rem; }
+    .tools dt { font-weight: 650; }
+    .tools dd { margin: 0; color: var(--muted); }
+
+    @media (max-width: 46rem) {
+      .page { grid-template-columns: 1fr; }
+      .sidebar, main { padding: var(--space); }
+      main { border-left: 0; border-top: 1px solid var(--line); }
+      section + section { margin-top: 1.9rem; }
+    }
+
+    @media (max-width: 25rem) {
+      .tools div { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳至正文</a>
+  <header class="site-header">
+    <nav class="frame navigation" aria-label="主导航">
+      <a class="site-name" href="#top">首页</a>
+      <a href="#about">关于我</a>
+      <a href="#projects">精选项目</a>
+      <a href="#tools">常用工具</a>
+    </nav>
+  </header>
+
+  <div class="frame page">
+    <!-- 个人信息集中在这里，后续可添加公开邮箱或替换为自己的照片。 -->
+    <aside class="sidebar" aria-label="个人信息">
+      <div class="avatar" aria-hidden="true">LY</div>
+      <h1>李乐煜</h1>
+      <p class="romanized" lang="en">Li Leyu</p>
+      <p class="focus">物理建模与科学计算</p>
+      <a class="account" href="https://github.com/llysw1067">GitHub · @llysw1067</a>
+    </aside>
+
+    <main id="main-content">
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">关于我</h2>
+        <p class="bio">我关注计算物理、光子晶体和实验数据分析，使用 COMSOL 建立物理模型，用 Python 整理数据和绘图，并用 LaTeX 撰写实验报告。</p>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">精选项目</h2>
+
+        <!-- 增加项目时复制一个 article，再填写方法、结果和验证状态。 -->
+        <article class="entry">
+          <div class="entry-header">
+            <h3>二维光子晶体能带计算</h3>
+            <span class="category">数值建模</span>
+          </div>
+          <p>用 COMSOL 建立二维方形晶格模型，沿布里渊区高对称路径扫描本征频率，绘制 TE 和 TM 能带并与教材结果作初步比较。</p>
+          <p class="status">已完成路径扫描与绘图，网格收敛与模式场仍待检查。</p>
+        </article>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3>非线性摆仿真</h3>
+            <span class="category">计算物理课程项目</span>
+          </div>
+          <p>用 Python 对非线性摆做数值仿真和结果可视化，并尝试用盒计数法估计分形维数。</p>
+          <p class="status">维数估计属于探索性结果。</p>
+        </article>
+
+        <article class="entry">
+          <div class="entry-header">
+            <h3>液晶电光效应实验</h3>
+            <span class="category">实验数据分析</span>
+          </div>
+          <p>编写数据处理脚本，分析电压与透射率的关系，提取特征电压，整理开关响应时间并撰写实验报告。</p>
+        </article>
+      </section>
+
+      <section id="tools" aria-labelledby="tools-title">
+        <h2 id="tools-title">常用工具</h2>
+        <dl class="tools">
+          <div><dt>Python</dt><dd>数值模拟、实验数据处理与绘图</dd></div>
+          <div><dt>COMSOL</dt><dd>周期结构建模与本征频率计算</dd></div>
+          <div><dt>LaTeX</dt><dd>实验报告、公式与图表排版</dd></div>
+        </dl>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
