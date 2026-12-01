@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="李乐煜的个人主页，记录光子晶体建模、计算物理和实验数据分析项目。">
+  <meta name="description" content="李乐煜的个人主页，记录手性参数实验、吸收光谱论文与 CUPT 竞赛经历。">
   <title>李乐煜 · 个人主页</title>
   <style>
     :root {
@@ -87,7 +87,7 @@
     h1 { margin: 1rem 0 0.15rem; font-size: clamp(1.75rem, 4vw, 2.2rem); }
     .romanized { margin: 0; color: var(--muted); font-size: 0.98rem; }
     .focus { margin: 1.25rem 0 0.75rem; font-weight: 650; }
-    .account { font-size: 0.94rem; overflow-wrap: anywhere; }
+    .account { display: inline-block; margin-top: 0.9rem; font-size: 0.94rem; overflow-wrap: anywhere; }
 
     main { padding: var(--space); border-left: 1px solid var(--line); }
     section + section { margin-top: 2.5rem; }
@@ -123,7 +123,7 @@
     <nav class="frame navigation" aria-label="主导航">
       <a class="site-name" href="#top">首页</a>
       <a href="#about">关于我</a>
-      <a href="#projects">精选项目</a>
+      <a href="#projects">科研与竞赛</a>
       <a href="#tools">常用工具</a>
     </nav>
   </header>
@@ -134,52 +134,54 @@
       <div class="avatar" aria-hidden="true">LY</div>
       <h1>李乐煜</h1>
       <p class="romanized" lang="en">Li Leyu</p>
-      <p class="focus">物理建模与科学计算</p>
+      <p class="focus">武汉大学</p>
+      <p class="romanized">物理学（强基计划）<br>2024 级本科生</p>
       <a class="account" href="https://github.com/llysw1067">GitHub · @llysw1067</a>
     </aside>
 
     <main id="main-content">
       <section id="about" aria-labelledby="about-title">
         <h2 id="about-title">关于我</h2>
-        <p class="bio">我关注计算物理、光子晶体和实验数据分析，使用 COMSOL 建立物理模型，用 Python 整理数据和绘图，并用 LaTeX 撰写实验报告。</p>
+        <p class="bio">我目前关注物理实验中的理论建模与数据分析。本科阶段参与手性参数实验和吸收光谱研究，并担任 CUPT 校赛蔗糖单色仪项目队长。</p>
       </section>
 
       <section id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">精选项目</h2>
+        <h2 id="projects-title">科研与竞赛</h2>
 
-        <!-- 增加项目时复制一个 article，再填写方法、结果和验证状态。 -->
+        <!-- 增加经历时复制一个 article，再填写个人分工和成果状态。 -->
         <article class="entry">
           <div class="entry-header">
-            <h3>二维光子晶体能带计算</h3>
-            <span class="category">数值建模</span>
+            <h3>手性参数实验</h3>
+            <span class="category">物理实验创新设计竞赛 · 2026</span>
           </div>
-          <p>用 COMSOL 建立二维方形晶格模型，沿布里渊区高对称路径扫描本征频率，绘制 TE 和 TM 能带并与教材结果作初步比较。</p>
-          <p class="status">已完成路径扫描与绘图，网格收敛与模式场仍待检查。</p>
+          <p>担任队长，参与理论分析、实验与数据处理，重点负责实验方案的迭代和优化。将实验对象拓展到手性分子，降低实验成本，并探索在本科教学中的应用。</p>
+          <p class="status">团队获湖北省大学生物理实验创新设计竞赛一等奖。</p>
         </article>
 
         <article class="entry">
           <div class="entry-header">
-            <h3>非线性摆仿真</h3>
-            <span class="category">计算物理课程项目</span>
+            <h3>《吸收光谱法测定分子跃迁偶极矩》</h3>
+            <span class="category">论文 · 第二作者</span>
           </div>
-          <p>用 Python 对非线性摆做数值仿真和结果可视化，并尝试用盒计数法估计分形维数。</p>
-          <p class="status">维数估计属于探索性结果。</p>
+          <p>协助数据处理，参与吸收光谱分析。</p>
+          <p class="status">获《大学物理》录用，待发表。</p>
         </article>
 
         <article class="entry">
           <div class="entry-header">
-            <h3>液晶电光效应实验</h3>
-            <span class="category">实验数据分析</span>
+            <h3>CUPT 校赛 · 蔗糖单色仪</h3>
+            <span class="category">物理学术竞赛 · 2026</span>
           </div>
-          <p>编写数据处理脚本，分析电压与透射率的关系，提取特征电压，整理开关响应时间并撰写实验报告。</p>
+          <p>担任队长，组织并参与预实验、理论建模和正式实验，随后完善理论模型。</p>
+          <p class="status">团队获校赛优秀奖。</p>
         </article>
       </section>
 
       <section id="tools" aria-labelledby="tools-title">
         <h2 id="tools-title">常用工具</h2>
         <dl class="tools">
-          <div><dt>Python</dt><dd>数值模拟、实验数据处理与绘图</dd></div>
-          <div><dt>COMSOL</dt><dd>周期结构建模与本征频率计算</dd></div>
+          <div><dt>Python</dt><dd>使用 NumPy 和 Matplotlib 处理数据与绘图</dd></div>
+          <div><dt>COMSOL</dt><dd>物理建模与仿真练习</dd></div>
           <div><dt>LaTeX</dt><dd>实验报告、公式与图表排版</dd></div>
         </dl>
       </section>
